@@ -80,12 +80,12 @@ def render_sidebar():
         st.sidebar.subheader("Admin Portal")
         
         menu_map = {
-            "AdminDashboard": "📊 Dashboard",
-            "AdminBooks": "📚 Books",
-            "AdminMembers": "👥 Members",
-            "AdminBorrowings": "📆 Borrowings",
-            "AdminReservations": "🔔 Reservations",
-            "AdminReports": "📈 Reports"
+            "AdminDashboard": "Dashboard",
+            "AdminBooks": "Books",
+            "AdminMembers": "Members",
+            "AdminBorrowings": "Borrowings",
+            "AdminReservations": "Reservations",
+            "AdminReports": "Reports"
         }
         
         for key, label in menu_map.items():
@@ -99,10 +99,10 @@ def render_sidebar():
         st.sidebar.subheader("Library Menu")
         
         menu_map = {
-            "Dashboard": "🏠 Dashboard",
-            "Search": "🔍 Search & Borrow",
-            "Reservations": "🔖 Reservations",
-            "History": "📜 History"
+            "Dashboard": "Dashboard",
+            "Search": "Search & Borrow",
+            "Reservations": "Reservations",
+            "History": "History"
         }
         
         for key, label in menu_map.items():
